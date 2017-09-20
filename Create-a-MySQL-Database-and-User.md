@@ -3,11 +3,11 @@ To get started, log into the MySQL root (administrative) account by issuing this
 mysql -u root -p
 ```
 You will be prompted for the password you set for the MySQL root account when you installed the software.
-
+First, we can create a separate database that e-commerce-api can control.
 ```mysql
 CREATE DATABASE e-commerce DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci;
 ```
-First, we can create a separate database that e-commerce-api can control.
+Next, we are going to create a separate MySQL user account that we will use exclusively to operate on our new database. Creating one-function databases and accounts is a good idea from a management and security standpoint.
 ```mysql
 GRANT ALL ON e-commerce.* TO 'e-commerce'@'localhost' IDENTIFIED BY 'secret';
 ```
